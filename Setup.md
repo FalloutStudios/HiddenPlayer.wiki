@@ -9,9 +9,22 @@ Download the **Latest Features** or **Current Release** of the Node.js.
 
 After that open the executable file to install Node.js _You can just install node to the default installation
 
+
 ## Check Node.js version
-Open the console or command prompt and type ```node -v``` to check node version.
+Open the console or command prompt and type `node -v` to check node version.
 
 Expected console output:
-```v*.*.*```
+
+`v*.*.*`
+
 _if the console output is an error try reinstalling Node.js_
+
+
+## Download bot
+Download the latest GitHub release of HiddenPlayer here: [GitHub Releases](https://github.com/FalloutStudios/HiddenPlayer/releases)
+
+`If possible don't use pre-releases`
+
+![Github release image](https://i.imgur.com/3SAqI1M.png)
+
+_Download the compressed file by clicking the **Source code.zip** from Assets dropdown_
