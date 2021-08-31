@@ -15,7 +15,7 @@ Open the console or command prompt and type `node -v` to check node version.
 
 Expected console output:
 
-`v*.*.*`
+`v16.8.0` or higher version
 
 _if the console output is an error try reinstalling Node.js_
 
