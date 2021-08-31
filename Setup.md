@@ -28,3 +28,9 @@ Download the latest GitHub release of HiddenPlayer here: [GitHub Releases](https
 ![Github release image](https://i.imgur.com/3SAqI1M.png)
 
 _Download the compressed file by clicking the **Source code.zip** from Assets dropdown_
+
+Extract the files from `Source Code.zip` and copy the first folder inside whenever you want.
+
+![](https://i.imgur.com/YXPxcGU.png)
+
+## Running the bot
